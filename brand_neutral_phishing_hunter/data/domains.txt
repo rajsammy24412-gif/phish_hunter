@@ -1,0 +1,4 @@
+# Add only domains you own, are authorized to assess, or have obtained from
+# a permitted threat-intelligence feed. These are documentation placeholders.
+example.com
+example.org
